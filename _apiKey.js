@@ -1,5 +1,5 @@
 const apiKey = "234567_Paste_Your_Own_API_Key_Here_7654321";
-const box = "https://rhq.ai";
+const box = "https://blueplane.org";
 const name = "pad";
 
 const appId = "org.tinlizzie.renkon-pad";
